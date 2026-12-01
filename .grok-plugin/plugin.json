@@ -1,0 +1,25 @@
+{
+  "name": "korpus-legal",
+  "version": "1.2.0",
+  "description": "European and Francophone legal, tax, case law, and Akoma Ntoso 3.0 / ELI statutory certification (FR, EU, LU, MC, AD) with SHA-256 & RFC 3161 proof.",
+  "author": {
+    "name": "Antica Labs",
+    "email": "contact@korpus.lu",
+    "url": "https://www.korpus.lu"
+  },
+  "homepage": "https://www.korpus.lu",
+  "repository": "https://github.com/antica-labs/korpus-mcp",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "law",
+    "tax",
+    "akoma-ntoso",
+    "eli",
+    "jurisprudence",
+    "luxembourg",
+    "france",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}

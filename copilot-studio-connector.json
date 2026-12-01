@@ -1,0 +1,99 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Korpus Legal",
+    "description": "European and Francophone legal, tax, case law, and Akoma Ntoso 3.0 / ELI statutory certification (FR, EU, LU, MC, AD) with SHA-256 & RFC 3161 proof.",
+    "version": "1.2.0",
+    "contact": {
+      "name": "Antica Labs",
+      "url": "https://www.korpus.lu/contact",
+      "email": "contact@korpus.lu"
+    },
+    "x-logo": {
+      "url": "https://raw.githubusercontent.com/antica-labs/korpus-mcp/main/assets/logo.png",
+      "backgroundColor": "#9C3A14"
+    }
+  },
+  "host": "www.korpus.lu",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json",
+    "text/event-stream"
+  ],
+  "paths": {
+    "/api/v1/mcp": {
+      "post": {
+        "summary": "Korpus Legal Remote MCP Server",
+        "description": "Akoma Ntoso 3.0 / ELI statutory certification, non-quashing verification & SHA-256 legal RAG.",
+        "x-ms-agentic-protocol": "mcp-streamable-1.0",
+        "operationId": "InvokeMCP",
+        "responses": {
+          "200": {
+            "description": "Streamable HTTP MCP JSON-RPC response"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {},
+  "parameters": {},
+  "responses": {},
+  "securityDefinitions": {
+    "oauth2-auth": {
+      "type": "oauth2",
+      "flow": "accessCode",
+      "authorizationUrl": "https://www.korpus.lu/api/oauth/authorize",
+      "tokenUrl": "https://www.korpus.lu/api/oauth/token",
+      "scopes": {
+        "mcp": "mcp",
+        "search": "search",
+        "rag": "rag",
+        "verify": "verify",
+        "legal": "legal"
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth2-auth": [
+        "mcp",
+        "search",
+        "rag",
+        "verify",
+        "legal"
+      ]
+    }
+  ],
+  "tags": [],
+  "x-logo": "https://raw.githubusercontent.com/antica-labs/korpus-mcp/main/assets/logo.png",
+  "x-support-email": "contact@korpus.lu",
+  "x-icon-brand-color": "#9C3A14",
+  "x-ms-connector-metadata": [
+    {
+      "propertyName": "Website",
+      "propertyValue": "https://www.korpus.lu"
+    },
+    {
+      "propertyName": "Privacy policy",
+      "propertyValue": "https://www.korpus.lu/confidentialite"
+    },
+    {
+      "propertyName": "Terms of service",
+      "propertyValue": "https://www.korpus.lu/cgu"
+    },
+    {
+      "propertyName": "Support email",
+      "propertyValue": "contact@korpus.lu"
+    },
+    {
+      "propertyName": "Logo URL",
+      "propertyValue": "https://raw.githubusercontent.com/antica-labs/korpus-mcp/main/assets/logo.png"
+    }
+  ]
+}
